@@ -1,0 +1,22 @@
+C:\Users\Василий\Downloads\sapper\sapper\bin\Debug\sapper.exe.config
+C:\Users\Василий\Downloads\sapper\sapper\bin\Debug\sapper.exe
+C:\Users\Василий\Downloads\sapper\sapper\bin\Debug\sapper.pdb
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.csproj.AssemblyReference.cache
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.Form1.resources
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.Properties.Resources.resources
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.csproj.GenerateResource.cache
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.csproj.CoreCompileInputs.cache
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.exe
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.pdb
+C:\Users\Василий\Downloads\sapper\sapper\obj\Debug\sapper.exe.config
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\bin\Debug\sapper.exe.config
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\bin\Debug\sapper.exe
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\bin\Debug\sapper.pdb
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.csproj.AssemblyReference.cache
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.exe.config
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.Form1.resources
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.Properties.Resources.resources
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.csproj.GenerateResource.cache
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.csproj.CoreCompileInputs.cache
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.exe
+C:\Users\Василий\OneDrive\Рабочий стол\laba13\sapper\sapper\obj\Debug\sapper.pdb
